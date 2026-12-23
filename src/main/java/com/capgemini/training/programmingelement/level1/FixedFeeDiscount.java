@@ -1,0 +1,13 @@
+package com.capgemini.training.programmingelement.level1;
+
+public class FixedFeeDiscount {
+    public static void main(String[] args) {
+        double fee = 125000.0;
+        double discountPercent = 10.0;
+        double discount = fee * discountPercent / 100.0;
+        double discountedFee = fee - discount;
+
+        System.out.println("The discount amount is INR " + discount
+                + " and final discounted fee is INR " + discountedFee);
+    }
+}
